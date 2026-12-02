@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' ws: wss:; worker-src 'self' blob:;" />
+    <meta name="theme-color" content="#f8f8f6" />
+    <meta name="description" content="Private peer-to-peer sharing in your browser." />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%p2p-icon.svg" />
+    <link rel="preload" href="%BASE_URL%fonts/SpaceGrotesk[wght].ttf" as="font" type="font/ttf" crossorigin />
+    <title>P2P</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
